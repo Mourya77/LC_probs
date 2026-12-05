@@ -1,0 +1,1 @@
+class Solution { public: string resultingString(string s) { string st; for (char c : s) { if (!st.empty() && (c - st.back() == 1 || st.back() - c == 1 || c - st.back() == 25 || st.back() - c == 25)) st.pop_back(); else st.push_back(c); } return st; } };
